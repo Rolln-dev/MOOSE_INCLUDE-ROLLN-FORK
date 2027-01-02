@@ -1,4 +1,4 @@
-env.info( '*** MOOSE GITHUB Commit Hash ID: 2027-01-01T16:15:13+01:00-7ad15baafa14d3bdef0f55fad1eaad6a0a59671e ***' )
+env.info( '*** MOOSE GITHUB Commit Hash ID: 2027-01-02T18:36:30+01:00-7948ff2dc9fb6ffc96cee99fcf5a876006d698e9 ***' )
 
 -- Automatic dynamic loading of development files, if they exists.
 -- Try to load Moose as individual script files from <DcsInstallDir\Script\Moose
@@ -281224,7 +281224,7 @@ MSRS.LoadConfigFile()
 --
 -- * `LOAD_CRATES` "chief, load crates", `DROP_CRATES` "chief, drop crates": all crates, as "Load ALL" and "Drop ALL crates" in the menu
 -- * `DROP_TROOPS` "chief, drop troops" or "chief, ropes ropes ropes", `EXTRACT_TROOPS` "chief, extract troops"
--- * `BUILD_CRATES` "chief, build crates", `REPAIR` "chief, repair crates"
+-- * `BUILD_CRATES` "chief, build crates", `REPAIR` "chief, repair crates", `PACK_CRATES` "chief, pack crates"
 -- * `CARGO` "chief, say cargo", `OWN_SMOKE` "chief, pop smoke", `BEACON` "chief, drop beacon"
 --
 -- The CTLD checks height, speed, doors and zones as usual. It does so when the call was recognised, so **keep the hover for two or three seconds after the call**. To get troops or crates from the stock, use the F10 menu.
@@ -281271,7 +281271,7 @@ MSRS.LoadConfigFile()
 -- @field #VOICECONTROL
 VOICECONTROL = {
   ClassName = "VOICECONTROL",
-  version   = "0.4.1",
+  version   = "0.4.2",
   verbose   = true,
 }
 
@@ -281335,6 +281335,7 @@ VOICECONTROL.Commands = {
     DROP_TROOPS    = { "_UnloadTroops",     nil, "troops" },
     EXTRACT_TROOPS = { "_ExtractTroops",    nil, "troops" },
     BUILD_CRATES   = { "_BuildCrates",      nil, "build" },
+    PACK_CRATES    = { "_PackCratesNearby", nil, "crates" }, -- Fix: new command, packs vehicles nearby into crates.
     REPAIR         = { "_RepairCrates",     nil, "build" },
     CARGO          = { "_ListCargo" },
     OWN_SMOKE      = { "SmokePositionNow", "UNIT" },

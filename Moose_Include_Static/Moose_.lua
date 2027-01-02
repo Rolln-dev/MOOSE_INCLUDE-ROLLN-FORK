@@ -1,4 +1,4 @@
-env.info('*** MOOSE GITHUB Commit Hash ID: 2027-01-01T16:15:13+01:00-7ad15baafa14d3bdef0f55fad1eaad6a0a59671e ***')
+env.info('*** MOOSE GITHUB Commit Hash ID: 2027-01-02T18:36:30+01:00-7948ff2dc9fb6ffc96cee99fcf5a876006d698e9 ***')
 if not MOOSE_DEVELOPMENT_FOLDER then
 MOOSE_DEVELOPMENT_FOLDER='Scripts'
 end
@@ -141220,7 +141220,7 @@ end
 MSRS.LoadConfigFile()
 VOICECONTROL={
 ClassName="VOICECONTROL",
-version="0.4.1",
+version="0.4.2",
 verbose=true,
 }
 VOICECONTROL.Commands={
@@ -141281,6 +141281,7 @@ DROP_CRATES={"_UnloadCrates",nil,"crates"},
 DROP_TROOPS={"_UnloadTroops",nil,"troops"},
 EXTRACT_TROOPS={"_ExtractTroops",nil,"troops"},
 BUILD_CRATES={"_BuildCrates",nil,"build"},
+PACK_CRATES={"_PackCratesNearby",nil,"crates"},
 REPAIR={"_RepairCrates",nil,"build"},
 CARGO={"_ListCargo"},
 OWN_SMOKE={"SmokePositionNow","UNIT"},
